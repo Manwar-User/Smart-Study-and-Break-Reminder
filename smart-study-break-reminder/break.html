@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rekomendasi istirahat singkat setelah sesi belajar selesai.">
+<meta name="theme-color" content="#2f4b7c">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Waktunya Istirahat - Smart Study &amp; Break Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="isi">
+    <a class="brand" href="index.html"><i data-ikon="jam"></i> Smart Study &amp; Break Reminder</a>
+    <div class="kanan">
+      <nav aria-label="Menu utama">
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="settings.html">Pengaturan</a></li>
+      </ul>
+    </nav>
+      <button type="button" class="tema-toggle" id="btnTema" aria-label="Ganti mode tampilan"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <i data-ikon="cangkir"></i>
+  <h1 id="judul">Sesi Belajar Selesai!</h1>
+  <p class="sub">Saatnya istirahat sejenak.</p>
+
+  <section class="panel rekom" id="rekom">
+    <p class="kecil">Rekomendasi Micro-Break:</p>
+    <p class="besar" id="lamaRekom">5 Menit</p>
+    <p id="saran">Coba lakukan peregangan ringan atau istirahatkan mata.</p>
+  </section>
+
+  <section class="panel rekom" id="hitung" hidden>
+    <p class="kecil">Sisa waktu istirahat</p>
+    <div class="waktu waktu-istirahat" id="waktuIstirahat" role="timer">05:00</div>
+    <p>Jauhkan pandangan dari layar dan tarik napas dalam.</p>
+    <div class="tengah"><button type="button" class="tombol tombol-garis" id="btnAkhiri">Akhiri Istirahat</button></div>
+  </section>
+
+  <div class="baris-tombol" id="aksi">
+    <button type="button" class="tombol" id="btnMulaiIstirahat">Mulai Istirahat</button>
+    <button type="button" class="tombol tombol-garis" id="btnLewati">Lewati</button>
+  </div>
+</main>
+<footer>&copy; 2026 Smart Study &amp; Break Reminder</footer>
+<script src="js/ikon.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/notifikasi.js"></script>
+<script src="js/break.js"></script>
+</body>
+</html>

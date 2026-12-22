@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Timer sesi belajar dari Smart Study &amp; Break Reminder.">
+<meta name="theme-color" content="#2f4b7c">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Timer - Smart Study &amp; Break Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="navbar fokus">
+  <div class="isi">
+    <span class="brand"><i data-ikon="jam"></i> Smart Study &amp; Break Reminder</span>
+    <button type="button" class="tema-toggle" id="btnTema" aria-label="Ganti mode tampilan"></button>
+  </div>
+</header>
+<main>
+  <span class="label-sesi" id="labelSesi">Belajar</span>
+  <div class="cincin">
+    <svg viewBox="0 0 200 200" aria-hidden="true">
+      <circle class="cincin-latar" cx="100" cy="100" r="90"/>
+      <circle class="cincin-isi" id="cincinIsi" cx="100" cy="100" r="90"/>
+    </svg>
+    <div class="waktu" id="waktu" role="timer">25:00</div>
+  </div>
+  <div class="baris-tombol">
+    <button type="button" class="tombol tombol-abu" id="btnPause"></button>
+    <button type="button" class="tombol tombol-abu" id="btnReset"><i data-ikon="reset"></i> Reset</button>
+    <button type="button" class="tombol tombol-garis" id="btnLebihAwal"><i data-ikon="centang"></i> Selesai Lebih Awal</button>
+  </div>
+  <p class="catatan pintasan">Tekan <kbd>Spasi</kbd> untuk pause atau lanjut.</p>
+  <div class="panel tip">
+    <i data-ikon="bohlam"></i>
+    <div><strong id="tipJudul">Tetap Fokus!</strong><p id="tipIsi">Istirahat akan diingatkan setelah sesi selesai.</p></div>
+  </div>
+  <p class="catatan" id="infoSuara" hidden>Suara diblokir browser. Klik di mana saja pada halaman ini satu kali agar nada pengingat bisa berbunyi.</p>
+</main>
+<footer>&copy; 2026 Smart Study &amp; Break Reminder</footer>
+<script src="js/ikon.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/notifikasi.js"></script>
+<script src="js/timer.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Timer belajar dengan pengingat istirahat otomatis. Atur aktivitas dan durasi, fokus, lalu istirahat tepat waktu. Gratis, tanpa daftar, dan datamu tersimpan di browser sendiri.">
+<meta name="theme-color" content="#2f4b7c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smart Study &amp; Break Reminder">
+<meta property="og:description" content="Timer belajar dengan pengingat istirahat otomatis. Atur aktivitas dan durasi, fokus, lalu istirahat tepat waktu. Gratis, tanpa daftar, dan datamu tersimpan di browser sendiri.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Beranda - Smart Study &amp; Break Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="isi">
+    <a class="brand" href="index.html"><i data-ikon="jam"></i> Smart Study &amp; Break Reminder</a>
+    <div class="kanan">
+      <nav aria-label="Menu utama">
+      <ul class="menu">
+        <li><a href="index.html" class="aktif" aria-current="page">Beranda</a></li>
+        <li><a href="settings.html">Pengaturan</a></li>
+      </ul>
+    </nav>
+      <button type="button" class="tema-toggle" id="btnTema" aria-label="Ganti mode tampilan"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <h1>Study Smart, Take a Break!</h1>
+  <p class="sub">Atur waktu belajar dan istirahatmu dengan mudah.</p>
+
+  <div class="panel sesi-jalan" id="sesiJalan" hidden>
+    <p id="infoSesiJalan"></p>
+    <div class="baris-tombol kiri-tombol">
+      <a class="tombol kecil" href="timer.html" id="btnLanjut">Lanjutkan</a>
+      <button type="button" class="tombol tombol-garis kecil" id="btnBatal">Batalkan Sesi</button>
+    </div>
+  </div>
+
+  <form class="panel form-mulai" id="formMulai">
+    <div class="baris-form">
+      <div>
+        <label for="aktivitas">Pilih Aktivitas:</label>
+        <select id="aktivitas"></select>
+      </div>
+      <div>
+        <label for="durasi">Durasi Sesi:</label>
+        <div class="dengan-satuan">
+          <input type="number" id="durasi" min="1" max="180" inputmode="numeric">
+          <span>menit</span>
+        </div>
+      </div>
+    </div>
+    <p class="pesan" id="pesan" role="alert"></p>
+    <div class="tengah"><button type="submit" class="tombol tombol-lebar"><i data-ikon="play"></i> Mulai</button></div>
+  </form>
+
+  <div class="ringkas">
+    <div class="tile"><i data-ikon="jam"></i><div><span>Total Waktu Hari Ini</span><strong id="totalHariIni">0 menit</strong></div></div>
+    <div class="tile"><i data-ikon="grafik"></i><div><span>Sesi Selesai</span><strong id="sesiHariIni">0 kali</strong></div></div>
+  </div>
+
+  <section class="panel panduan" id="panduan" hidden>
+    <h2>Cara pakai</h2>
+    <ol>
+      <li>Pilih aktivitas dan durasi, lalu tekan <strong>Mulai</strong>.</li>
+      <li>Fokus sampai alarm berbunyi, lalu matikan alarmnya.</li>
+      <li>Ambil istirahat sejenak, lalu mulai sesi berikutnya kalau sudah siap.</li>
+    </ol>
+  </section>
+
+  <div class="panel izin" id="izin" hidden>
+    <p><strong>Aktifkan notifikasi</strong><br>Supaya pengingat tetap muncul walau tab ini sedang tidak dibuka.</p>
+    <button type="button" class="tombol tombol-garis kecil" id="btnIzin">Aktifkan</button>
+  </div>
+</main>
+<footer>&copy; 2026 Smart Study &amp; Break Reminder</footer>
+<script src="js/ikon.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/notifikasi.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

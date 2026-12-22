@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Atur durasi belajar, istirahat, daftar aktivitas, dan pengingat.">
+<meta name="theme-color" content="#2f4b7c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Pengaturan - Smart Study &amp; Break Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="isi">
+    <a class="brand" href="index.html"><i data-ikon="jam"></i> Smart Study &amp; Break Reminder</a>
+    <div class="kanan">
+      <nav aria-label="Menu utama">
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="settings.html" class="aktif" aria-current="page">Pengaturan</a></li>
+      </ul>
+    </nav>
+      <button type="button" class="tema-toggle" id="btnTema" aria-label="Ganti mode tampilan"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <h1>Pengaturan</h1>
+  <p class="sub">Sesuaikan durasi, aktivitas, dan pengingat sesukamu.</p>
+
+  <form class="panel kiri form-setting" id="formSetting">
+    <div class="baris-form">
+      <div><label for="sDurasi">Durasi belajar bawaan (menit)</label><input type="number" id="sDurasi" min="1" max="180"></div>
+      <div><label for="sPendek">Istirahat pendek (menit)</label><input type="number" id="sPendek" min="1" max="30"></div>
+      <div><label for="sPanjang">Istirahat panjang (menit)</label><input type="number" id="sPanjang" min="1" max="60"></div>
+      <div><label for="sSiklus">Istirahat panjang setiap (sesi)</label><input type="number" id="sSiklus" min="2" max="10"></div>
+    </div>
+    <p class="catatan">Istirahat panjang dipakai setelah sesi 50 menit atau lebih, atau setiap kelipatan jumlah sesi di atas dalam satu hari.</p>
+    <label class="centang"><input type="checkbox" id="sSuara"> Bunyikan nada saat sesi selesai</label>
+    <label class="centang"><input type="checkbox" id="sNotif"> Tampilkan notifikasi browser dan getar (muncul walau tab tidak dibuka)</label>
+    <div class="izin-baris">
+      <p class="catatan" id="statusNotif"></p>
+      <button type="button" class="tombol tombol-garis kecil" id="btnIzin">Izinkan Notifikasi</button>
+      <button type="button" class="tombol tombol-garis kecil" id="btnTes">Coba Alarm</button>
+    </div>
+    <p class="pesan" id="pesan" role="status"></p>
+    <button type="submit" class="tombol">Simpan Pengaturan</button>
+  </form>
+
+  <section class="panel kiri aktivitas-panel">
+    <h2>Aktivitas</h2>
+    <p class="catatan">Daftar ini muncul di pilihan aktivitas pada halaman Beranda.</p>
+    <ul class="chip-list" id="daftarAktivitas"></ul>
+    <form class="tambah-aktivitas" id="formAktivitas">
+      <input type="text" id="aktivitasBaru" maxlength="20" placeholder="Contoh: Membaca" aria-label="Nama aktivitas baru">
+      <button type="submit" class="tombol tombol-garis">Tambah</button>
+    </form>
+    <p class="pesan" id="pesanAktivitas" role="status"></p>
+  </section>
+
+  <section class="panel kiri data-panel">
+    <h2>Data</h2>
+    <p class="catatan">Data tersimpan di browser ini (localStorage), tidak dikirim ke mana pun. Riwayat sesi dipakai untuk ringkasan hari ini di Beranda dan hitungan istirahat panjang.</p>
+    <div class="baris-tombol kiri-tombol">
+      <button type="button" class="tombol tombol-bahaya" id="btnHapus">Hapus Semua Data</button>
+    </div>
+    <p class="pesan" id="pesanData" role="status"></p>
+  </section>
+</main>
+<footer>&copy; 2026 Smart Study &amp; Break Reminder</footer>
+<script src="js/ikon.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/notifikasi.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

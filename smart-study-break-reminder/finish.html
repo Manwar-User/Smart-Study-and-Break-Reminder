@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sesi belajar selesai. Mulai sesi berikutnya atau kembali ke beranda.">
+<meta name="theme-color" content="#2f4b7c">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Sesi Selesai - Smart Study &amp; Break Reminder</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/tema.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="isi">
+    <a class="brand" href="index.html"><i data-ikon="jam"></i> Smart Study &amp; Break Reminder</a>
+    <div class="kanan">
+      <nav aria-label="Menu utama">
+      <ul class="menu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="settings.html">Pengaturan</a></li>
+      </ul>
+    </nav>
+      <button type="button" class="tema-toggle" id="btnTema" aria-label="Ganti mode tampilan"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="lingkar"><i data-ikon="centang"></i></div>
+  <h1>Sesi Selesai!</h1>
+  <p class="sub">Sampai jumpa di sesi berikutnya.</p>
+  <p class="info-siklus" id="infoSiklus"></p>
+  <div class="baris-tombol">
+    <button type="button" class="tombol tombol-lebar" id="btnLagi" hidden></button>
+    <a class="tombol tombol-lebar" id="linkBeranda" href="index.html"><i data-ikon="rumah"></i> Kembali ke Beranda</a>
+  </div>
+</main>
+<footer>&copy; 2026 Smart Study &amp; Break Reminder</footer>
+<script src="js/ikon.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/notifikasi.js"></script>
+<script src="js/finish.js"></script>
+</body>
+</html>
